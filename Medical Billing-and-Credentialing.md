@@ -1,0 +1,1 @@
+If you are looking for [**medical billing and credentialing**](https://www.medrev.co/credentialing/) services? Then Medical Revenue Associates Inc. is the place for you. We are professionals. Using our expert physician billing services, you can be confident of thorough follow-up and quicker attention to open claims.
